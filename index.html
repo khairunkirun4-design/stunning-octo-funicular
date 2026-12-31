@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Wipe</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wipe" aria-hidden="true">
+      <span class="wipe__panel"></span>
+      <span class="wipe__panel"></span>
+      <span class="wipe__panel"></span>
+    </div>
+
+    <main class="shell">
+      <header class="nav">
+        <button class="brand" type="button" data-page="home" aria-label="Buka halaman Beranda">
+          <span class="brand__mark"></span>
+          Studio Wipe
+        </button>
+        <nav class="nav__links" aria-label="Navigasi utama">
+          <button class="nav__link is-active" type="button" data-page="home">Beranda</button>
+          <button class="nav__link" type="button" data-page="work">Karya</button>
+          <button class="nav__link" type="button" data-page="about">Tentang</button>
+        </nav>
+      </header>
+
+      <section class="page is-active" data-page-name="home" aria-labelledby="home-title">
+        <div class="hero">
+          <p class="eyebrow">Desain digital &amp; gerak</p>
+          <h1 id="home-title">Gerak yang<br /><em>meninggalkan jejak.</em></h1>
+          <p class="intro">Koleksi eksplorasi visual yang memadukan warna, bentuk, dan ritme.</p>
+          <button class="cta" type="button" data-page="work">
+            Jelajahi karya
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <div class="orb orb--home" aria-hidden="true">
+          <div class="orb__ring"></div>
+        </div>
+      </section>
+
+      <section class="page" data-page-name="work" aria-labelledby="work-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Pilihan terbaru</p>
+          <h2 id="work-title">Karya <em>terpilih</em></h2>
+        </div>
+        <div class="cards">
+          <article class="card card--one">
+            <span class="card__number">01</span>
+            <h3>Spektrum</h3>
+          </article>
+          <article class="card card--two">
+            <span class="card__number">02</span>
+            <h3>Gravitasi</h3>
+          </article>
+          <article class="card card--three">
+            <span class="card__number">03</span>
+            <h3>Ritme</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" data-page-name="about" aria-labelledby="about-title" hidden>
+        <div class="about">
+          <p class="eyebrow">Tentang studio</p>
+          <h2 id="about-title">Kami membuat identitas yang <em>hidup.</em></h2>
+          <p class="about__copy">Sebagai studio independen, kami membantu merek berkomunikasi melalui sistem visual yang tegas dan berenergi.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
